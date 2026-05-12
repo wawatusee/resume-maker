@@ -1,0 +1,36 @@
+[
+  {
+    "id": "comp_001",
+    "categorie": "Régie & Production",
+    "competences": [
+      {"nom": "Régie plateau TV", "niveau": 5},
+      {"nom": "Régie cinéma", "niveau": 5},
+      {"nom": "Régie théâtre", "niveau": 5},
+      {"nom": "Logistique tournage", "niveau": 5},
+      {"nom": "Encadrement d'équipe", "niveau": 4},
+      {"nom": "Gestion de planning", "niveau": 4}
+    ]
+  },
+  {
+    "id": "comp_002",
+    "categorie": "Développement Web",
+    "competences": [
+      {"nom": "Full Stack Web", "niveau": 4},
+      {"nom": "PHP", "niveau": 4},
+      {"nom": "JavaScript", "niveau": 4},
+      {"nom": "HTML / CSS", "niveau": 5},
+      {"nom": "MySQL", "niveau": 3},
+      {"nom": "ActionScript / Flash", "niveau": 4}
+    ]
+  },
+  {
+    "id": "comp_003",
+    "categorie": "Outils & Logiciels",
+    "competences": [
+      {"nom": "Suite Adobe", "niveau": 4},
+      {"nom": "Microsoft Office", "niveau": 4},
+      {"nom": "Prise de son", "niveau": 3},
+      {"nom": "Cadrage / Prises de vues", "niveau": 3}
+    ]
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "maternelle": ["Français"],
+  "autres": [
+    {
+      "id": "lang_001",
+      "langue": "Anglais",
+      "comprehension_orale": "C1",
+      "comprehension_ecrite": "B2",
+      "expression_orale_continu": "B2",
+      "interaction_orale": "C1",
+      "expression_ecrite": "C1"
+    },
+    {
+      "id": "lang_002",
+      "langue": "Néerlandais",
+      "comprehension_orale": "A1",
+      "comprehension_ecrite": "A1",
+      "expression_orale_continu": "A1",
+      "interaction_orale": "A1",
+      "expression_ecrite": "A1"
+    },
+    {
+      "id": "lang_003",
+      "langue": "Espagnol",
+      "comprehension_orale": "B2",
+      "comprehension_ecrite": "B2",
+      "expression_orale_continu": "B2",
+      "interaction_orale": "B2",
+      "expression_ecrite": "B1"
+    }
+  ]
+}

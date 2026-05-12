@@ -1,0 +1,101 @@
+[
+  {
+    "id": "exp_001",
+    "poste": "Régisseur de plateau, Cadreur",
+    "employeur": "DEVISU",
+    "date_debut": "2023-05-01",
+    "date_fin": "2023-07-01",
+    "en_cours": false,
+    "lieu": "Berlin, Allemagne",
+    "description": "Relation avec l'ambassade, prises de vues. Organisation des 30 interviews pour WPHF, Global: Women Peace 2023.",
+    "tags": ["régie", "cadreur", "tournage", "international"]
+  },
+  {
+    "id": "exp_002",
+    "poste": "Régisseur, Technicien Son",
+    "employeur": "LFO-PROD",
+    "date_debut": "2022-05-01",
+    "date_fin": "2022-11-01",
+    "en_cours": false,
+    "lieu": "Abidjan, Côte d'Ivoire",
+    "description": "Organisation tournage, Abidjan et Bruxelles. Encadrement du tournage et de la post-production, prise de son.",
+    "tags": ["régie", "son", "tournage", "post-production"]
+  },
+  {
+    "id": "exp_003",
+    "poste": "Développeur Web Full Stack",
+    "employeur": "Indépendant",
+    "date_debut": "2021-06-18",
+    "date_fin": null,
+    "en_cours": true,
+    "lieu": "Bruxelles, Belgique",
+    "description": "Développement d'applications web full stack en tant qu'indépendant.",
+    "tags": ["web", "développement", "full stack", "indépendant"]
+  },
+  {
+    "id": "exp_004",
+    "poste": "Planificateur de Techniciens TV",
+    "employeur": "RTBF",
+    "date_debut": "2014-10-01",
+    "date_fin": "2019-06-01",
+    "en_cours": false,
+    "lieu": "Bruxelles, Belgique",
+    "description": "Création et gestion des planning de techniciens en production TV et Radio.",
+    "tags": ["planification", "TV", "radio", "RTBF"]
+  },
+  {
+    "id": "exp_005",
+    "poste": "Régisseur Plateau et Général",
+    "employeur": "RTBF",
+    "date_debut": "2011-01-01",
+    "date_fin": "2014-09-01",
+    "en_cours": false,
+    "lieu": "Bruxelles, Belgique",
+    "description": "Responsable de la logistique et de l'intendance des plateaux pour diverses émissions TV. Organisation des tournages et encadrement de l'équipe en extérieur.",
+    "tags": ["régie", "plateau", "TV", "RTBF", "logistique"]
+  },
+  {
+    "id": "exp_006",
+    "poste": "Intégrateur Développeur Action Script",
+    "employeur": "CEGOS",
+    "date_debut": "2008-12-01",
+    "date_fin": "2009-12-01",
+    "en_cours": false,
+    "lieu": "France",
+    "description": "Développement des mécaniques de jeu dans un studio de serious-game. Intégration des contenus et visuels.",
+    "tags": ["développement", "ActionScript", "serious game", "e-learning"]
+  },
+  {
+    "id": "exp_007",
+    "poste": "Développeur Web, Action Script, Création de modules e-learning",
+    "employeur": "Indépendant & CEGOS",
+    "date_debut": "2004-06-01",
+    "date_fin": "2009-12-01",
+    "en_cours": false,
+    "lieu": "France",
+    "description": "Création de sites internet Full Flash, création de contenus, intégration, mise en ligne.",
+    "tags": ["développement", "web", "Flash", "e-learning"]
+  },
+  {
+    "id": "exp_008",
+    "poste": "Régisseur Cinéma",
+    "employeur": "Productions de cinéma, séries TV, publicité",
+    "date_debut": "1998-09-01",
+    "date_fin": "2003-12-01",
+    "en_cours": false,
+    "lieu": "France / International",
+    "description": "Responsable de l'organisation matérielle et logistique d'un tournage.",
+    "tags": ["régie", "cinéma", "tournage", "logistique"]
+  },
+  {
+    "id": "exp_009",
+    "poste": "Régisseur Théâtre",
+    "employeur": "Troupes de théâtre, Théâtres nationaux, Festivals",
+    "date_debut": "1990-07-01",
+    "date_fin": "1998-08-01",
+    "en_cours": false,
+    "lieu": "France",
+    "description": "Responsable de plateau et organisation de tournées.",
+    "tags": ["régie", "théâtre", "festival", "tournée"]
+  }
+]

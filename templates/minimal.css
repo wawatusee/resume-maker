@@ -1,0 +1,133 @@
+/* ═══════════════════════════════════════════════════════
+   TEMPLATE : MINIMAL
+   Ultra-épuré, Helvetica-like, noir et blanc
+   ═══════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap');
+
+:root {
+  --color-primary: #000000;
+  --color-accent:  #000000;
+  --color-text:    #111111;
+  --color-muted:   #888888;
+  --color-bg:      #ffffff;
+  --color-border:  #e0e0e0;
+  --color-tag-bg:  #f0f0f0;
+  --color-tag-txt: #333333;
+  --font-head:     'Outfit', Helvetica, Arial, sans-serif;
+  --font-body:     'Outfit', Helvetica, Arial, sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body.cv-page {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 13px;
+  line-height: 1.5;
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 60px 64px;
+}
+
+/* ── EN-TÊTE ────────────────────────────────────────── */
+.cv-header {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+  border-bottom: 2px solid #000;
+}
+
+.cv-photo {
+  width: 80px; height: 80px;
+  border-radius: 0;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.cv-name {
+  font-size: 2.6rem;
+  font-weight: 700;
+  color: #000;
+  letter-spacing: -0.04em;
+  line-height: 1;
+  margin-bottom: 14px;
+}
+
+.cv-contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2px 20px;
+  font-size: 12px;
+  color: var(--color-muted);
+  font-weight: 300;
+}
+
+.cv-contact-grid a { color: #000; text-decoration: underline; }
+
+/* ── SECTIONS ───────────────────────────────────────── */
+.cv-section { margin-bottom: 30px; }
+
+.cv-section-title {
+  font-size: 0.68rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: var(--color-muted);
+  margin-bottom: 14px;
+  padding-bottom: 6px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* ── ACCROCHE ───────────────────────────────────────── */
+.cv-accroche p { font-weight: 300; font-size: 14px; color: #333; }
+
+/* ── ITEMS ──────────────────────────────────────────── */
+.cv-item { margin-bottom: 14px; padding-bottom: 14px; border-bottom: 1px solid #f0f0f0; }
+.cv-item:last-child { border-bottom: none; margin-bottom: 0; }
+
+.cv-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.cv-item-title { font-weight: 600; font-size: 0.88rem; }
+.cv-item-meta  { font-size: 11px; color: var(--color-muted); font-weight: 300; }
+.cv-item-desc  { font-size: 12.5px; color: #555; margin-top: 4px; font-weight: 300; }
+
+/* ── TAGS ───────────────────────────────────────────── */
+.cv-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 6px; }
+.cv-tag {
+  border: 1px solid #ccc;
+  color: #555;
+  font-size: 10.5px;
+  padding: 1px 7px;
+  border-radius: 0;
+  font-weight: 400;
+}
+
+/* ── COMPÉTENCES ────────────────────────────────────── */
+.cv-comp-group { margin-bottom: 14px; }
+.cv-comp-category { font-size: 0.75rem; font-weight: 600; color: #444; text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; }
+.cv-comp-list { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 20px; }
+.cv-comp-item { display: flex; align-items: center; justify-content: space-between; }
+.cv-comp-name { font-size: 12.5px; font-weight: 300; }
+.cv-comp-bar { display: flex; gap: 3px; }
+.cv-comp-dot { width: 8px; height: 8px; border-radius: 0; border: 1.5px solid #ccc; background: transparent; }
+.cv-comp-dot.filled { background: #000; border-color: #000; }
+
+/* ── LANGUES ────────────────────────────────────────── */
+.cv-lang-table { width: 100%; border-collapse: collapse; font-size: 11.5px; }
+.cv-lang-table th, .cv-lang-table td { padding: 5px 8px; text-align: center; border: 1px solid var(--color-border); }
+.cv-lang-table th { background: #000; color: #fff; font-weight: 400; font-size: 11px; }
+.cv-lang-table td:first-child { text-align: left; }
+.cv-lang-legend { font-size: 10.5px; color: var(--color-muted); margin-top: 4px; }
+
+/* ── DIVERS ─────────────────────────────────────────── */
+.cv-divers p { font-size: 12.5px; margin-bottom: 4px; font-weight: 300; }

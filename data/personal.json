@@ -1,0 +1,19 @@
+{
+    "nom": "Kieran Labarrère",
+    "titre": "Régisseur, gestion de logistique intendance de tournage",
+    "date_naissance": "02\/08\/1969",
+    "nationalite": "Française",
+    "sexe": "Masculin",
+    "telephone": "(+32) 0486632009",
+    "email": "kieran1@hotmail.fr",
+    "site_web": "",
+    "linkedin": "",
+    "photo": "",
+    "accroche": "Développeur web full stack avec des compétences solides en PHP, JavaScript, HTML\/CSS, et une expérience complémentaire dans la production audiovisuelle, le cinéma, le théâtre et la télévision. ​ Plus de 30 ans d'expertise dans des environnements variés, combinant créativité et maîtrise technique. ​",
+    "adresse": {
+        "rue": "Chaussée de Haecht, 262",
+        "code_postal": "1030",
+        "ville": "Schaerbeek",
+        "pays": "Belgique"
+    }
+}

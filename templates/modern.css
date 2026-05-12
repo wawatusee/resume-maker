@@ -1,0 +1,208 @@
+/* ═══════════════════════════════════════════════════════
+   TEMPLATE : MODERN
+   Design bicolonne avec bandeau latéral foncé
+   ═══════════════════════════════════════════════════════ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,500;0,700;1,300&family=DM+Serif+Display:ital@0;1&display=swap');
+
+:root {
+  --color-primary: #0f2027;
+  --color-accent:  #00b4d8;
+  --color-text:    #1c1c1c;
+  --color-muted:   #8a9bb0;
+  --color-bg:      #ffffff;
+  --color-sidebar: #0f2027;
+  --color-sidebar-text: #cddde8;
+  --color-border:  #e2e8f0;
+  --color-tag-bg:  #e0f4f9;
+  --color-tag-txt: #0077a8;
+  --font-head:     'DM Serif Display', Georgia, serif;
+  --font-body:     'DM Sans', sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body.cv-page {
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-body);
+  font-size: 14px;
+  line-height: 1.6;
+  max-width: 840px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+/* ── EN-TÊTE full-width ─────────────────────────────── */
+.cv-header {
+  grid-column: 1 / -1;
+  background: var(--color-sidebar);
+  color: #fff;
+  display: flex;
+  gap: 24px;
+  align-items: center;
+  padding: 32px 40px;
+}
+
+.cv-photo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--color-accent);
+  flex-shrink: 0;
+}
+
+.cv-name {
+  font-family: var(--font-head);
+  font-size: 2.4rem;
+  color: #fff;
+  letter-spacing: -0.01em;
+  line-height: 1.1;
+  margin-bottom: 12px;
+}
+
+.cv-contact-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  font-size: 12.5px;
+  color: var(--color-sidebar-text);
+}
+
+.cv-contact-grid a { color: var(--color-accent); text-decoration: none; }
+
+/* ── SECTIONS (layout grille) ───────────────────────── */
+/* Les sections paires vont dans la colonne gauche (sidebar), impaires à droite */
+/* Mais on utilise une approche plus simple : tout dans le flux */
+.cv-page > .cv-section:not(.cv-header) {
+  padding: 24px 32px;
+}
+
+/* Sidebar gauche pour compétences et langues */
+.cv-competences,
+.cv-langues,
+.cv-divers {
+  background: #f8fbfd;
+  border-right: 1px solid var(--color-border);
+  grid-column: 1;
+}
+
+.cv-accroche,
+.cv-experiences,
+.cv-formations {
+  grid-column: 2;
+}
+
+/* Réinitialisation pour hébergement simple (sans grid complexe) */
+body.cv-page {
+  display: block;
+  padding: 0;
+}
+
+.cv-main-content {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+}
+
+.cv-sidebar { background: #f0f6fa; padding: 28px 24px; }
+.cv-body    { padding: 28px 36px; }
+
+/* ─── Réajustement flat pour compatibilité maximale ─── */
+body.cv-page { padding: 0; }
+
+.cv-header { padding: 36px 48px; }
+
+.cv-section {
+  padding: 20px 48px;
+  border-bottom: 1px solid var(--color-border);
+}
+.cv-section:last-child { border-bottom: none; }
+
+.cv-section-title {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: var(--color-accent);
+  margin-bottom: 16px;
+}
+
+/* ── ACCROCHE ───────────────────────────────────────── */
+.cv-accroche {
+  background: #f7fafc;
+}
+.cv-accroche p {
+  font-style: italic;
+  font-size: 0.97rem;
+  color: #445;
+  font-family: var(--font-head);
+}
+
+/* ── ITEMS ──────────────────────────────────────────── */
+.cv-item {
+  margin-bottom: 18px;
+  padding-bottom: 18px;
+  border-bottom: 1px solid #eef2f7;
+}
+.cv-item:last-child { border-bottom: none; margin-bottom: 0; }
+
+.cv-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 4px;
+}
+
+.cv-item-title { font-weight: 700; font-size: 0.93rem; }
+
+.cv-item-meta {
+  font-size: 11.5px;
+  color: var(--color-muted);
+  background: var(--color-tag-bg);
+  padding: 2px 8px;
+  border-radius: 20px;
+  white-space: nowrap;
+}
+
+.cv-item-desc { font-size: 13px; color: #4a5568; margin-top: 4px; font-weight: 300; }
+
+/* ── TAGS ───────────────────────────────────────────── */
+.cv-tags { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.cv-tag {
+  background: var(--color-tag-bg);
+  color: var(--color-tag-txt);
+  font-size: 11px;
+  padding: 2px 9px;
+  border-radius: 20px;
+  font-weight: 500;
+}
+
+/* ── COMPÉTENCES ────────────────────────────────────── */
+.cv-comp-group { margin-bottom: 18px; }
+.cv-comp-category {
+  font-size: 0.78rem; font-weight: 700;
+  text-transform: uppercase; letter-spacing: 0.06em;
+  color: var(--color-muted); margin-bottom: 10px;
+}
+.cv-comp-list { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 24px; }
+.cv-comp-item { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.cv-comp-name { font-size: 13px; }
+.cv-comp-bar { display: flex; gap: 4px; }
+.cv-comp-dot { width: 9px; height: 9px; border-radius: 50%; background: #d4e9f4; }
+.cv-comp-dot.filled { background: var(--color-accent); }
+
+/* ── LANGUES ────────────────────────────────────────── */
+.cv-lang-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+.cv-lang-table th, .cv-lang-table td { padding: 6px 10px; text-align: center; border: 1px solid var(--color-border); }
+.cv-lang-table th { background: var(--color-primary); color: #fff; font-size: 11px; font-weight: 500; }
+.cv-lang-table td:first-child { text-align: left; }
+.cv-lang-legend { font-size: 11px; color: var(--color-muted); margin-top: 6px; font-style: italic; }
+
+/* ── DIVERS ─────────────────────────────────────────── */
+.cv-divers p { font-size: 13px; margin-bottom: 4px; }

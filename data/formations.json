@@ -1,0 +1,28 @@
+[
+  {
+    "id": "form_001",
+    "diplome": "Développeur Web Back-End",
+    "etablissement": "CF2M",
+    "date_debut": "2020-01-01",
+    "date_fin": "2021-06-18",
+    "en_cours": false,
+    "lieu": "St-Gilles, Belgique",
+    "adresse": "87-89 Avenue du Parc, 1060, St-Gilles, Belgique",
+    "site_web": "https://www.cf2m.be/",
+    "description": "Formation de développeur web back-end.",
+    "matieres": ["PHP", "MySQL", "JavaScript", "HTML/CSS"]
+  },
+  {
+    "id": "form_002",
+    "diplome": "BAC A1",
+    "etablissement": "Lycée René Cassin",
+    "date_debut": "1987-09-03",
+    "date_fin": "1988-07-01",
+    "en_cours": false,
+    "lieu": "Bayonne, France",
+    "adresse": "2 Rue de Lasseguette, 64100, Bayonne, France",
+    "site_web": "https://www.lyceecassinbayonne.fr/",
+    "description": "Baccalauréat série A1 (Lettres et Arts).",
+    "matieres": ["Lettres", "Arts", "Philosophie"]
+  }
+]
