@@ -1,0 +1,20 @@
+[
+  {
+    "id": "acc_001",
+    "nom": "Accroche Régisseur",
+    "titre": "Régisseur de plateau & logistique tournage",
+    "texte": "Régisseur expérimenté avec plus de 30 ans dans la production audiovisuelle, le cinéma, le théâtre et la télévision. Solide expertise en organisation de tournages, logistique et encadrement d'équipes techniques."
+  },
+  {
+    "id": "acc_002",
+    "nom": "Accroche Développeur Web",
+    "titre": "Développeur Web Full Stack",
+    "texte": "Développeur web full stack avec une double culture technique et audiovisuelle. Maîtrise des environnements PHP, JavaScript et des outils Adobe, enrichie par une longue expérience en production TV et cinéma."
+  },
+  {
+    "id": "acc_003",
+    "nom": "Accroche Profil Polyvalent",
+    "titre": "Régisseur & Développeur Web — Profil polyvalent",
+    "texte": "Profil atypique alliant 30 ans de régie audiovisuelle (cinéma, TV, théâtre) à une expertise en développement web full stack. Capacité à piloter des projets techniques complexes, de la logistique terrain à l'intégration numérique."
+  }
+]

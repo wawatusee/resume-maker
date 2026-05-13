@@ -35,6 +35,25 @@ $divers      = read_json('divers');
 $exp_map  = array_column($experiences, null, 'id');
 $form_map = array_column($formations,  null, 'id');
 $comp_map = array_column($competences, null, 'id');
+
+// Résoudre titre et accroche selon le mode du CV
+$accroches  = read_json('accroches');
+$acc_map    = array_column($accroches, null, 'id');
+$cv_titre    = $personal['titre']    ?? '';
+$cv_accroche = $personal['accroche'] ?? '';
+
+$mode = $cv['accroche_mode'] ?? 'libre';
+if ($mode === 'bibliotheque' && !empty($cv['accroche_id'])) {
+    $acc = $acc_map[$cv['accroche_id']] ?? null;
+    if ($acc) {
+        $cv_titre    = $acc['titre'] ?? $cv_titre;
+        $cv_accroche = $acc['texte'] ?? $cv_accroche;
+    }
+}
+// Les champs libres surchargent toujours si remplis
+if (!empty($cv['titre_libre']))    $cv_titre    = $cv['titre_libre'];
+if (!empty($cv['accroche_libre'])) $cv_accroche = $cv['accroche_libre'];
+
 $template = $cv['template'] ?? 'classic';
 ?>
 <!DOCTYPE html>
@@ -86,8 +105,8 @@ $template = $cv['template'] ?? 'classic';
     <?php endif; ?>
     <div class="cv-identity">
       <h1 class="cv-name"><?= htmlspecialchars($personal['nom'] ?? '') ?></h1>
-      <?php if (!empty($personal['titre'])): ?>
-      <div style="margin-bottom:8px;font-style:italic;opacity:.8"><?= htmlspecialchars($personal['titre']) ?></div>
+      <?php if (!empty($cv_titre)): ?>
+      <div style="margin-bottom:8px;font-style:italic;opacity:.85"><?= htmlspecialchars($cv_titre) ?></div>
       <?php endif; ?>
       <div class="cv-contact-grid">
         <?php if (!empty($personal['date_naissance'])): ?>
@@ -118,7 +137,7 @@ $template = $cv['template'] ?? 'classic';
   <?php elseif ($section['type'] === 'accroche'): ?>
   <section class="cv-section cv-accroche">
     <h2 class="cv-section-title">Profil</h2>
-    <p><?= htmlspecialchars($personal['accroche'] ?? '') ?></p>
+    <p><?= htmlspecialchars($cv_accroche) ?></p>
   </section>
 
   <?php elseif ($section['type'] === 'experiences'): ?>

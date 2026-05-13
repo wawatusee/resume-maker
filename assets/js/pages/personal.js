@@ -75,21 +75,24 @@ async function renderPersonal() {
       </div>
     </div>
 
-    <div class="card mt-20">
-      <div class="card-header"><span class="card-title">Accroche / Profil</span></div>
-      <div class="card-body">
-        <div class="form-group">
-          <label>Texte d'accroche</label>
-          <textarea id="p_accroche" rows="4">${escHtml(data.accroche||'')}</textarea>
+    <div class="card mt-20" style="border-color:rgba(245,158,11,.35);background:rgba(245,158,11,.05)">
+      <div class="card-body" style="display:flex;align-items:center;gap:16px;padding:16px 20px">
+        <span style="font-size:1.5rem">✦</span>
+        <div style="flex:1">
+          <div style="font-weight:600;margin-bottom:3px">Titres &amp; Accroches</div>
+          <div class="text-muted text-sm">
+            Les accroches et titres sont gérés dans la bibliothèque dédiée,
+            puis choisis dans le <strong>Composer</strong> pour chaque CV.
+          </div>
         </div>
-        <div class="form-group mt-16">
-          <label>Titre / Fonction principale</label>
-          <input type="text" id="p_titre" value="${escHtml(data.titre||'')}">
+        <div style="display:flex;gap:8px;flex-shrink:0">
+          <button class="btn btn-secondary btn-sm" onclick="navigate('accroches')">Bibliothèque</button>
+          <button class="btn btn-secondary btn-sm" onclick="navigate('composer')">Composer</button>
         </div>
       </div>
     </div>
 
-    <div style="margin-top:20px; text-align:right">
+    <div style="margin-top:20px;text-align:right">
       <button class="btn btn-primary" onclick="savePersonal()">💾 Enregistrer</button>
     </div>
   `;
@@ -98,7 +101,6 @@ async function renderPersonal() {
 async function savePersonal() {
   const data = {
     nom:           document.getElementById('p_nom').value,
-    titre:         document.getElementById('p_titre').value,
     date_naissance:document.getElementById('p_dob').value,
     nationalite:   document.getElementById('p_nat').value,
     sexe:          document.getElementById('p_sex').value,
@@ -107,7 +109,6 @@ async function savePersonal() {
     site_web:      document.getElementById('p_web').value,
     linkedin:      document.getElementById('p_linkedin').value,
     photo:         document.getElementById('p_photo').value,
-    accroche:      document.getElementById('p_accroche').value,
     adresse: {
       rue:         document.getElementById('p_rue').value,
       code_postal: document.getElementById('p_cp').value,

@@ -58,9 +58,11 @@
         "id": "cv_002",
         "nom": "CV Développeur Web",
         "description": "CV orienté développement web et numérique",
-        "date_creation": "2024-01-01",
-        "date_modification": "2024-01-01",
         "template": "modern",
+        "accroche_mode": "bibliotheque",
+        "accroche_id": "acc_002",
+        "titre_libre": "",
+        "accroche_libre": "",
         "sections": [
             {
                 "type": "personal",
@@ -104,96 +106,7 @@
                 "type": "divers",
                 "visible": false
             }
-        ]
-    },
-    {
-        "id": "cv_1775677831459",
-        "nom": "régisseur",
-        "description": "",
-        "template": "classic",
-        "sections": [
-            {
-                "type": "personal",
-                "visible": true,
-                "ids": []
-            },
-            {
-                "type": "accroche",
-                "visible": true,
-                "ids": []
-            },
-            {
-                "type": "experiences",
-                "visible": true,
-                "ids": []
-            },
-            {
-                "type": "formations",
-                "visible": true,
-                "ids": []
-            },
-            {
-                "type": "competences",
-                "visible": true,
-                "ids": []
-            },
-            {
-                "type": "langues",
-                "visible": true,
-                "ids": []
-            },
-            {
-                "type": "divers",
-                "visible": true,
-                "ids": []
-            }
         ],
-        "date_modification": "2026-04-08",
-        "date_creation": "2026-04-08"
-    },
-    {
-        "id": "cv_1775823348981",
-        "nom": "Nouveau CV",
-        "description": "",
-        "template": "classic",
-        "sections": [
-            {
-                "type": "personal",
-                "visible": true,
-                "ids": []
-            },
-            {
-                "type": "accroche",
-                "visible": true,
-                "ids": []
-            },
-            {
-                "type": "experiences",
-                "visible": true,
-                "ids": []
-            },
-            {
-                "type": "formations",
-                "visible": true,
-                "ids": []
-            },
-            {
-                "type": "competences",
-                "visible": true,
-                "ids": []
-            },
-            {
-                "type": "langues",
-                "visible": true,
-                "ids": []
-            },
-            {
-                "type": "divers",
-                "visible": true,
-                "ids": []
-            }
-        ],
-        "date_modification": "2026-04-10",
-        "date_creation": "2026-04-10"
+        "date_modification": "2026-05-13"
     }
 ]
