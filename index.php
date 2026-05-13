@@ -26,6 +26,9 @@
       <li><a href="#" class="nav-link" data-page="personal">
         <span class="nav-icon">◎</span> Informations personnelles
       </a></li>
+      <li><a href="#" class="nav-link" data-page="accroches">
+        <span class="nav-icon">✦</span> Accroches &amp; Titres
+      </a></li>
       <li><a href="#" class="nav-link" data-page="experiences">
         <span class="nav-icon">◈</span> Expériences
       </a></li>
@@ -80,6 +83,7 @@
 
 <script src="assets/js/api.js"></script>
 <script src="assets/js/pages/dashboard.js"></script>
+<script src="assets/js/pages/accroches.js"></script>
 <script src="assets/js/pages/personal.js"></script>
 <script src="assets/js/pages/experiences.js"></script>
 <script src="assets/js/pages/formations.js"></script>

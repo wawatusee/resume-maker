@@ -132,12 +132,30 @@ function render_cv_html($cv) {
     $competences = read_json('competences');
     $langues     = read_json('langues');
     $divers      = read_json('divers');
+    $accroches   = read_json('accroches');
 
     $exp_map  = array_column($experiences, null, 'id');
     $form_map = array_column($formations,  null, 'id');
     $comp_map = array_column($competences, null, 'id');
+    $acc_map  = array_column($accroches,   null, 'id');
 
     $template = $cv['template'] ?? 'classic';
+
+    // Résoudre titre et accroche selon le mode
+    $cv_titre   = $personal['titre']    ?? '';
+    $cv_accroche = $personal['accroche'] ?? '';
+
+    $mode = $cv['accroche_mode'] ?? 'libre';
+    if ($mode === 'bibliotheque' && !empty($cv['accroche_id'])) {
+        $acc = $acc_map[$cv['accroche_id']] ?? null;
+        if ($acc) {
+            $cv_titre    = $acc['titre'] ?? $cv_titre;
+            $cv_accroche = $acc['texte'] ?? $cv_accroche;
+        }
+    }
+    // Les champs libres surchargent toujours la bibliothèque si remplis
+    if (!empty($cv['titre_libre']))    $cv_titre    = $cv['titre_libre'];
+    if (!empty($cv['accroche_libre'])) $cv_accroche = $cv['accroche_libre'];
 
     ob_start();
     ?>
@@ -160,6 +178,9 @@ function render_cv_html($cv) {
             <?php endif; ?>
             <div class="cv-identity">
                 <h1 class="cv-name"><?= htmlspecialchars($personal['nom'] ?? '') ?></h1>
+            <?php if (!empty($cv_titre)): ?>
+            <div style="margin-bottom:8px;font-style:italic;opacity:.85"><?= htmlspecialchars($cv_titre) ?></div>
+            <?php endif; ?>
                 <div class="cv-contact-grid">
                     <?php if (!empty($personal['date_naissance'])): ?>
                     <span><strong>Né(e) le&nbsp;:</strong> <?= htmlspecialchars($personal['date_naissance']) ?></span>
@@ -186,7 +207,7 @@ function render_cv_html($cv) {
         <?php elseif ($section['type'] === 'accroche'): ?>
         <section class="cv-section cv-accroche">
             <h2 class="cv-section-title">Profil</h2>
-            <p><?= htmlspecialchars($personal['accroche'] ?? '') ?></p>
+            <p><?= htmlspecialchars($cv_accroche) ?></p>
         </section>
 
         <?php elseif ($section['type'] === 'experiences'): ?>

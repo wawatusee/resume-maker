@@ -4,6 +4,7 @@
 const PAGES = {
   dashboard:   { title: 'Tableau de bord',          render: renderDashboard },
   personal:    { title: 'Informations personnelles', render: renderPersonal },
+  accroches:   { title: 'Accroches & Titres',        render: renderAccroches },
   experiences: { title: 'Expériences professionnelles', render: renderExperiences },
   formations:  { title: 'Formations & Éducation',   render: renderFormations },
   competences: { title: 'Compétences',               render: renderCompetences },
